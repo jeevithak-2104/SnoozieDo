@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SnoozieDo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button id="themeBtn" onclick="toggleTheme()">🌙</button>
+
+<h1>SnoozieDo</h1>
+
+<div class="tabs">
+  <button onclick="showSection('notes')">Notes</button>
+  <button onclick="showSection('todo')">To-Do</button>
+  <button onclick="showSection('reminder')">Reminders</button>
+</div>
+
+<div id="notes" class="section">
+  <textarea id="noteText" placeholder="What's on your mind rn?"></textarea>
+  <button onclick="addNote()">Add</button>
+  <ul id="notesList"></ul>
+</div>
+
+<div id="todo" class="section">
+  <input id="todoText" placeholder="Enter task">
+  <button onclick="addTodo()">Add</button>
+  <ul id="todoList"></ul>
+</div>
+
+<div id="reminder" class="section">
+  <input id="reminderText" placeholder="Reminder">
+  <input type="time" id="reminderTime">
+  <button onclick="addReminder()">Add</button>
+  <ul id="reminderList"></ul>
+</div>
+
+<audio id="alarmSound" src="alarm.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
